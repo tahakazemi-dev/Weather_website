@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آب‌وهوا</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1><i class="fa-solid fa-cloud-sun"></i> آب‌وهوا</h1>
+        </header>
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="نام شهر را وارد کنید..." autocomplete="off" />
+            <button id="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <!-- Error Message -->
+        <div class="error-message hidden" id="error-msg">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <span id="error-text">شهر پیدا نشد.</span>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="loader hidden" id="loader">
+            <div class="spinner"></div>
+        </div>
+
+        <!-- Weather Card -->
+        <div class="weather-card hidden" id="weather-card">
+
+            <div class="card-top">
+                <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span id="city-name">تهران</span>
+                    <span id="country-code">IR</span>
+                </div>
+                <div class="date" id="weather-date">—</div>
+            </div>
+
+            <div class="card-main">
+                <div class="temp-block">
+                    <span id="temperature"></span>
+                    <span class="unit">°C</span>
+                </div>
+
+            </div>
+
+            <div class="card-details">
+                <div class="detail-item">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span>رطوبت(%)</span>
+                    <strong id="humidity"></strong>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <span>باد(km/h)</span>
+                    <strong id="wind-speed"></strong>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>دید(miles)</span>
+                    <strong id="visibility"></strong>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <span>فشار(hpa)</span>
+                    <strong id="pressure"></strong>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Forecast Section -->
+        <div class="forecast-section hidden" id="forecast-section">
+            <h2 class="forecast-title">پیش‌بینی ۵ روزه</h2>
+            <div class="forecast-list" id="forecast-list">
+                <!-- forecast items injected by JS -->
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
