@@ -1,5 +1,5 @@
 const apiKey = "4349d54162a24b16950101849261205";
-const baseUrl = "http://api.weatherapi.com/v1/current.json?key=";
+const baseUrl = "https://api.weatherapi.com/v1/current.json?key=";
 
 //global var
 const searchBtn = document.querySelector("#search-btn")
